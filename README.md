@@ -2,7 +2,7 @@
 
 ### Explore the universe together.
 
-**Developed and maintained by ProbeTech**
+**Original Project continued by ProbeTech**
 
 ## A New Frontier in Starfield Multiplayer
 
