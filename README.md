@@ -1,49 +1,82 @@
-# PULSAR
+# STARFIELD: UNITED HORIZONS
 
-## I am not developing this any more, and it is open for anyone to take over
+### Explore the universe together.
 
-I ran out of time to continue PULSAR. Rather than let it go quiet and
-disappear, I have published everything.
+**Developed and maintained by ProbeTech**
 
-The full source is in this repository under GPL-3.0: the SFSE plugin, the tool,
-the companion daemon, the relay and the lobby backend. Nothing is held back and
-there is no gatekeeping. Fork it, publish it, rename it, take it in a different
-direction. You do not need to ask me.
+## A New Frontier in Starfield Multiplayer
 
-It works, and real people have played it. It also has bugs that break co-op in
-specific situations, and nobody is fixing them right now. Both of those are
-true, and [docs/OVERVIEW.md](docs/OVERVIEW.md) tells you which is which before
-you invest any time.
+Starfield: United Horizons is an open-source cooperative multiplayer project dedicated to bringing players together in the vast universe of Starfield.
 
-If you want to pick it up, start at [BUILD.md](BUILD.md) and
-[docs/design/](docs/design/).
+Our vision is to transform the traditional single-player experience into a shared adventure where players can explore distant worlds, fight alongside each other, undertake cooperative missions, build settlements and create unforgettable experiences together.
+
+## Continuing the PULSAR Legacy
+
+United Horizons builds upon the original PULSAR multiplayer project, whose developer generously released the complete source code under the GPL-3.0 license, allowing the community to continue its development.
+
+We would like to express our appreciation to the original developer and contributors for their pioneering work in bringing multiplayer functionality to Starfield.
+
+ProbeTech is continuing this work through an independent fork, with the goal of improving stability, expanding functionality and developing a reliable multiplayer framework for the Starfield community.
+
+## Project Objectives
+
+- Stable and reliable multiplayer connectivity.
+- Smooth player movement and animation synchronization.
+- Cooperative combat and exploration.
+- Shared interactive environments.
+- Cooperative missions and activities.
+- Character and inventory synchronization.
+- Dedicated server infrastructure.
+- Persistent multiplayer environments.
+- Multiplayer spaceship operations.
+- Expanded multiplayer modding capabilities.
+
+## Current Development Status
+
+Starfield: United Horizons is currently in its initial technical evaluation and development phase.
+
+The inherited PULSAR framework has demonstrated functional cooperative gameplay. However, known synchronization issues, engine limitations and stability problems remain.
+
+Our initial priority is to review the existing source code, establish a reproducible build environment, verify compatibility and create a stable foundation before introducing new features.
+
+This is an experimental project under active development and should not yet be considered a production-ready multiplayer experience.
+
+## Open-Source Development
+
+United Horizons continues under the GPL-3.0 license.
+
+The inherited source code includes the SFSE plugin, multiplayer tool, companion daemon, relay server and lobby backend.
+
+Developers, reverse engineers, Creation Kit modders, Papyrus scripters and multiplayer enthusiasts are welcome to contribute to the project's future.
+
+## Technical Documentation
+
+- [Project Overview](docs/OVERVIEW.md)
+- [Build Instructions](BUILD.md)
+- [Technical Design and Architecture](docs/design/)
+
+## Our Vision
+
+Starfield offers an extraordinary universe filled with possibilities. We believe that exploring this universe together can open an entirely new dimension of gameplay.
+
+United Horizons is the beginning of that journey.
+
+**One universe. Countless adventures. Together.**
 
 ---
 
-Co-op multiplayer for Starfield. Play through the game together with a friend.
+**Starfield: United Horizons**
 
-## Status for players
+A ProbeTech Multiplayer Project.
 
-You can still download and play it. The release on this page works.
+Based on the original PULSAR project.
 
-**The official lobby and relay stay up until the end of 2026.** They are paid
-for until then, so until that point everything works out of the box: host, share
-a code, play. After that, assume they are gone. If you are reading this in 2027
-or later, plan for it.
+Licensed under GPL-3.0.
 
-That deadline is survivable by design, and deliberately so. No lobby address is
-compiled into the tool: it reads one from a config file or an environment
-variable, and falls back to a local stack when neither is set. Hosting your own
-lobby and your own relay is documented further down, and the source for both is
-in this repository. Nothing about the mod depends on my server continuing to
-exist.
+This is an independent, unofficial community project and is not affiliated with or endorsed by Bethesda Game Studios.
 
-If you are taking the project over, that end-of-2026 date is your runway for
-standing up your own instance without any gap for players.
 
-**Bug reports no longer lead to fixes from me.** Filing an issue is still worth
-doing, because it leaves a record for whoever continues the project, but please
-do not wait on a reply. Most known problems are already listed further down and
+**Bug reports.** Most known problems are already listed further down and
 in [docs/OVERVIEW.md](docs/OVERVIEW.md).
 
 ## What you need
